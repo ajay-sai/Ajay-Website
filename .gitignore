@@ -19,3 +19,12 @@ github-secret-formatted.json
 
 # Images now served from Cloud Storage - keep local for reference only
 # public/images/
+
+# Environment / secrets (added 2026-11-30 — a committed .env with live keys was removed in e60e327)
+.env
+.env.*
+!.env.example
+
+# Replit / tool state (tracked copies remain until history purge)
+.local/
+.config/
